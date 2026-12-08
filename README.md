@@ -1,4 +1,6 @@
-### 👋 About Me
+### 📊 GitHub Stats
+
+![GitHub Streak](https://streak-stats.demolab.com?user=codeworkspace0&theme=tokyonight&hide_border=true)
 
 Computer Engineering student with a strong foundation in programming fundamentals, Object-Oriented Programming, and Data Structures & Algorithms. Experienced in building practical applications in C++, Python, and JavaScript—ranging from management systems to browser extensions. Currently exploring Artificial Intelligence and Machine Learning while seeking entry-level software development opportunities.
 
